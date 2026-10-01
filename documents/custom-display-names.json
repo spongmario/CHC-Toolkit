@@ -1,10 +1,17 @@
 {
   "pathways": {
     "pathways/MDM.pdf": "Billing/Coding",
-    "pathways/Pregnancy WI.docx.pdf": "Pregnancy Concerns"
+    "pathways/Pregnancy WI.docx.pdf": "Pregnancy Concerns",
+    "pathways/oud/bup-start-method-comparison.pdf": "Start method comparison",
+    "pathways/oud/bup-start-injection-options.pdf": "Injection start options",
+    "pathways/oud/bup-start-traditional.pdf": "Traditional start (oral)",
+    "pathways/oud/bup-start-high-dose.pdf": "High dose start (oral)",
+    "pathways/oud/bup-start-low-dose-7-days.pdf": "Low dose 7-day start (oral)",
+    "pathways/oud/bup-start-low-dose-brixadi.pdf": "Low dose Brixadi (3-day)",
+    "pathways/oud/bup-start-rapid-injection.pdf": "Rapid injection start (Sublocade/Brixadi)"
   },
   "ptGuides": {
-    "pt-guides/lower-back.pdf": "Lower Back"
+    "pt-guides/Lower Back.pdf": "Lower Back"
   },
   "handouts": {}
 }

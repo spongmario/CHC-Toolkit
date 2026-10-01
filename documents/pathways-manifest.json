@@ -45,6 +45,55 @@
     "file": "pathways/hypertension-flowchart.pdf",
     "type": "pdf",
     "category": "pathway"
+  },
+  {
+    "name": "Start Method Comparison",
+    "file": "pathways/oud/bup-start-method-comparison.pdf",
+    "type": "pdf",
+    "category": "oud",
+    "sortOrder": 1
+  },
+  {
+    "name": "Injection Start Options",
+    "file": "pathways/oud/bup-start-injection-options.pdf",
+    "type": "pdf",
+    "category": "oud",
+    "sortOrder": 2
+  },
+  {
+    "name": "Traditional Start (Oral)",
+    "file": "pathways/oud/bup-start-traditional.pdf",
+    "type": "pdf",
+    "category": "oud",
+    "sortOrder": 3
+  },
+  {
+    "name": "High Dose Start (Oral)",
+    "file": "pathways/oud/bup-start-high-dose.pdf",
+    "type": "pdf",
+    "category": "oud",
+    "sortOrder": 4
+  },
+  {
+    "name": "Low Dose 7-Day Start (Oral)",
+    "file": "pathways/oud/bup-start-low-dose-7-days.pdf",
+    "type": "pdf",
+    "category": "oud",
+    "sortOrder": 5
+  },
+  {
+    "name": "Low Dose Brixadi (3-Day)",
+    "file": "pathways/oud/bup-start-low-dose-brixadi.pdf",
+    "type": "pdf",
+    "category": "oud",
+    "sortOrder": 6
+  },
+  {
+    "name": "Rapid Injection Start",
+    "file": "pathways/oud/bup-start-rapid-injection.pdf",
+    "type": "pdf",
+    "category": "oud",
+    "sortOrder": 7
   }
 ]
 

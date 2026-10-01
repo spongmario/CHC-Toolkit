@@ -808,7 +808,8 @@ async function loadPathways() {
                 fileType: manifestItemFileType(item),
                 url: documentsAssetUrl(item.file),
                 relatedPathway: item.relatedPathway || null,
-                category: item.category || 'pathway' // Default to 'pathway' for backward compatibility
+                category: item.category || 'pathway', // Default to 'pathway' for backward compatibility
+                sortOrder: item.sortOrder ?? null
             };
             
             // Handle nested pathway
@@ -944,8 +945,14 @@ function renderPathways(filter = '', category = null) {
         });
     }
     
-    // Sort alphabetically by display name
+    // Sort by sortOrder when set, otherwise alphabetically by display name
     filteredPathways.sort((a, b) => {
+        const orderA = a.sortOrder;
+        const orderB = b.sortOrder;
+        if (orderA != null || orderB != null) {
+            const diff = (orderA ?? Number.MAX_SAFE_INTEGER) - (orderB ?? Number.MAX_SAFE_INTEGER);
+            if (diff !== 0) return diff;
+        }
         const nameA = (a.displayName || a.name).toLowerCase();
         const nameB = (b.displayName || b.name).toLowerCase();
         return nameA.localeCompare(nameB);
@@ -966,7 +973,7 @@ function renderPathways(filter = '', category = null) {
     }
     
     if (filteredPathways.length === 0) {
-        const categoryLabel = category === 'guide' ? 'Guides' : 'Clinical Pathways';
+        const categoryLabel = getPathwayCategoryLabel(category);
         container.innerHTML = `
             <div class="empty-pathways">
                 <div class="empty-icon">🔍</div>
@@ -1526,6 +1533,15 @@ async function initializePathways() {
             renderPathways(e.target.value);
         });
     }
+}
+
+function getPathwayCategoryLabel(category) {
+    const labels = {
+        guide: 'Guides',
+        pathway: 'Clinical Pathways',
+        oud: 'OUD resources'
+    };
+    return labels[category] || 'Resources';
 }
 
 // Switch pathway category tab
