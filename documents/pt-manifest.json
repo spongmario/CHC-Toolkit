@@ -1,7 +1,7 @@
 [
   {
     "name": "Lower Back",
-    "file": "pt-guides/lower-back.pdf",
+    "file": "pt-guides/Lower Back.pdf",
     "type": "pdf",
     "variantGroup": "lower-back",
     "variantLang": "english"
@@ -15,38 +15,22 @@
   },
   {
     "name": "Upper Back",
-    "file": "pt-guides/upper-back.pdf",
-    "type": "pdf"
-  },
-  {
-    "name": "Shoulder Pain",
-    "file": "pt-guides/shoulder-pain.pdf",
+    "file": "pt-guides/Upper Back v2.pdf",
     "type": "pdf"
   },
   {
     "name": "Plantar Fasciitis",
-    "file": "pt-guides/plantar-fasciitis.pdf",
-    "type": "pdf"
-  },
-  {
-    "name": "Ankle Sprain",
-    "file": "pt-guides/ankle-sprain.pdf",
-    "type": "pdf"
-  },
-  {
-    "name": "Knee Sprain",
-    "file": "pt-guides/knee-sprain.pdf",
+    "file": "pt-guides/Plantar Fasciitis.pdf",
     "type": "pdf"
   },
   {
     "name": "Cervical Radiculopathy",
-    "file": "pt-guides/cervical-radiculopathy.pdf",
+    "file": "pt-guides/Cervical Radiculopathy Exercises.pdf",
     "type": "pdf"
   },
   {
     "name": "TMJ",
-    "file": "pt-guides/tmj.pdf",
+    "file": "pt-guides/TMJ Exercises.pdf",
     "type": "pdf"
   }
 ]
-
