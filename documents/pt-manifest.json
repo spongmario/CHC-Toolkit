@@ -32,5 +32,15 @@
     "name": "TMJ",
     "file": "pt-guides/TMJ Exercises.pdf",
     "type": "pdf"
+  },
+  {
+    "name": "Neck Sprain",
+    "file": "pt-guides/Neck Sprain.pdf",
+    "type": "pdf"
+  },
+  {
+    "name": "Shoulder Sprain",
+    "file": "pt-guides/Shoulder Sprain.pdf",
+    "type": "pdf"
   }
 ]

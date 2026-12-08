@@ -47,6 +47,12 @@
     "category": "pathway"
   },
   {
+    "name": "C. Diff Testing",
+    "file": "pathways/c-diff-testing.pdf",
+    "type": "pdf",
+    "category": "pathway"
+  },
+  {
     "name": "Start Method Comparison",
     "file": "pathways/oud/bup-start-method-comparison.pdf",
     "type": "pdf",
