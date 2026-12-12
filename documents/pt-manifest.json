@@ -42,5 +42,10 @@
     "name": "Shoulder Sprain",
     "file": "pt-guides/Shoulder Sprain.pdf",
     "type": "pdf"
+  },
+  {
+    "name": "Knee Sprain",
+    "file": "pt-guides/Knee Sprain Exercises.pdf",
+    "type": "pdf"
   }
 ]
